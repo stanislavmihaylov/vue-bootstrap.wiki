@@ -1,0 +1,1 @@
+This is a fork of the [create-vue](https://github.com/vuejs/create-vue), where we are extending its existing functionality while keeping it up to date with the original repository. Feel free to contribute and help make this project even better!
